@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Employee Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Employee Details</h1>
+
+    <div class="buttons">
+        <button onclick="printPage()">🖨️ Print</button>
+        <button onclick="downloadExcel()">📊 Export to Excel</button>
+    </div>
+
+    <table id="employeeTable">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Department</th>
+                <th>Salary</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>101</td>
+                <td>Maaya</td>
+                <td>IT</td>
+                <td>50000</td>
+            </tr>
+            <tr>
+                <td>102</td>
+                <td>Rahul</td>
+                <td>HR</td>
+                <td>40000</td>
+            </tr>
+            <tr>
+                <td>103</td>
+                <td>Sneha</td>
+                <td>Finance</td>
+                <td>60000</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
